@@ -14,6 +14,8 @@ import random
     Transformée de Fourier Dicrète Rapide par Entrelacement de Paramètres 
     
     (et calcul à la volée de la permutation des composantes de l'entrée - sans calcul préalable des nombres binaires miroirs).
+
+    voir aussi : https://www.researchgate.net/publication/419418363_A_Discrete_Fast_Fourier_Transform_Algorithm_Based_on_Parameters_Interleaving
     
     Basée sur le théorème diviser pour régner (avec card(s) = N = 2**K):
     
