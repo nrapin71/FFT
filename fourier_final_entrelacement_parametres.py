@@ -9,7 +9,7 @@ import random
 
     CEA LIST 06/10/2025
 
-    LICENCE CC BY-SA 4.0
+    LICENCE Apache License 2.0
     
     Transformée de Fourier Dicrète Rapide avec calcul à la volée de la permutation (sans passer par les nombres binaires miroirs)
     
