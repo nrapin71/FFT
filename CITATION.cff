@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ou adaptez cet algorithme, veuillez le citer comme suit."
+authors:
+  - family-names: "RAPIN"
+    given-names: "Nicolas"
+title: "Transformée de Fourier Rapide Discrète par Entrelacement de Paramètres "
+version: 1.0.0
+date-released: 2026-12-16
+url: "https://github.com/nrapin71/FFT/"
