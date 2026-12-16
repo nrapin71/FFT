@@ -11,7 +11,9 @@ import random
 
     LICENCE Apache License 2.0
     
-    Transformée de Fourier Dicrète Rapide avec calcul à la volée de la permutation (sans passer par les nombres binaires miroirs)
+    Transformée de Fourier Dicrète Rapide par Entrelacement de Paramètres 
+    
+    et calcul à la volée de la permutation des valeurs de l'entrée (sans passer par les nombres binaires miroirs).
     
     Basée sur le théorème diviser pour régner (avec card(s) = N = 2**K):
     
