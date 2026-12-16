@@ -13,7 +13,7 @@ import random
     
     Transformée de Fourier Dicrète Rapide par Entrelacement de Paramètres 
     
-    et calcul à la volée de la permutation des valeurs de l'entrée (sans passer par les nombres binaires miroirs).
+    (et calcul à la volée de la permutation des composantes de l'entrée - sans calcul préalable des nombres binaires miroirs).
     
     Basée sur le théorème diviser pour régner (avec card(s) = N = 2**K):
     
